@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:${db.host:localhost}}:${DB_PORT:${db.port:5432}}/${DB_NAME:${db.name:feedbackdb}}
+    username: ${DB_USER:${db.user:feedback}}
+    password: ${DB_PASSWORD:${db.password:feedback}}
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+app:
+  mlBaseUrl: ${ML_BASE_URL:http://localhost:8000}
